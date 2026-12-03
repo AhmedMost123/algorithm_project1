@@ -1,0 +1,5 @@
+[
+  { "name": "4x4 normal",        "n": 4, "missing1": [0, 0], "missing2": [3, 2] },
+  { "name": "8x8 max size",      "n": 8, "missing1": [0, 0], "missing2": [7, 6] },
+  { "name": "same color, impossible", "n": 4, "missing1": [0, 0], "missing2": [1, 1] }
+]
