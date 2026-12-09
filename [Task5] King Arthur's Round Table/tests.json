@@ -1,0 +1,44 @@
+{
+  "tests": [
+    {
+      "id": "T1",
+      "name": "Complete",
+      "n": 3,
+      "enemy_pairs": [],
+      "expected_output": [0, 1, 2],
+      "closure_check": "friends[2][0] = T"
+    },
+    {
+      "id": "T2",
+      "name": "Ring 4",
+      "n": 4,
+      "enemy_pairs": [[0, 2], [1, 3]],
+      "expected_output": [0, 1, 2, 3],
+      "closure_check": "friends[3][0] = T"
+    },
+    {
+      "id": "T3",
+      "name": "Trace 5",
+      "n": 5,
+      "enemy_pairs": [[0, 1], [3, 4]],
+      "expected_output": [0, 2, 3, 1, 4],
+      "closure_check": "friends[4][0] = T"
+    },
+    {
+      "id": "T4",
+      "name": "Bipartite K3,3",
+      "n": 6,
+      "enemy_pairs": [[0, 1], [0, 2], [1, 2], [3, 4], [3, 5], [4, 5]],
+      "expected_output": [0, 3, 1, 4, 2, 5],
+      "closure_check": "friends[5][0] = T"
+    },
+    {
+      "id": "T5",
+      "name": "Closure Trap",
+      "n": 6,
+      "enemy_pairs": [[0, 5], [1, 3], [2, 4]],
+      "expected_output": [0, 1, 2, 3, 5, 4],
+      "closure_check": "friends[4][0] = T"
+    }
+  ]
+}
