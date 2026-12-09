@@ -1,0 +1,12 @@
+[
+  {"name": "4x4 top-left corner", "n": 2, "missingRow": 0, "missingCol": 0, "expectedTileCount": 5},
+  {"name": "4x4 bottom-right corner", "n": 2, "missingRow": 3, "missingCol": 3, "expectedTileCount": 5},
+  {"name": "4x4 top-right inner corner", "n": 2, "missingRow": 1, "missingCol": 2, "expectedTileCount": 5},
+  {"name": "4x4 bottom-left inner corner", "n": 2, "missingRow": 2, "missingCol": 1, "expectedTileCount": 5},
+  {"name": "8x8 top-right corner", "n": 3, "missingRow": 0, "missingCol": 7, "expectedTileCount": 21},
+  {"name": "8x8 bottom-left corner", "n": 3, "missingRow": 7, "missingCol": 0, "expectedTileCount": 21},
+  {"name": "8x8 inner corner", "n": 3, "missingRow": 4, "missingCol": 4, "expectedTileCount": 21},
+  {"name": "8x8 top edge next to split", "n": 3, "missingRow": 0, "missingCol": 3, "expectedTileCount": 21},
+  {"name": "16x16 bottom edge next to split", "n": 4, "missingRow": 15, "missingCol": 7, "expectedTileCount": 85},
+  {"name": "32x32 interior", "n": 5, "missingRow": 11, "missingCol": 17, "expectedTileCount": 341}
+]
