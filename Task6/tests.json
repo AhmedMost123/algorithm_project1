@@ -1,0 +1,9 @@
+[
+  {"name": "1x1 single square", "n": 1, "expectedSquares": 1, "expectedToothpicks": 4, "expectedRemoved": 1},
+  {"name": "2x2 grid", "n": 2, "expectedSquares": 5, "expectedToothpicks": 12, "expectedRemoved": 3},
+  {"name": "3x3 grid", "n": 3, "expectedSquares": 14, "expectedToothpicks": 24, "expectedRemoved": 6},
+  {"name": "4x4 grid", "n": 4, "expectedSquares": 30, "expectedToothpicks": 40, "expectedRemoved": 9},
+  {"name": "5x5 max size", "n": 5, "expectedSquares": 55, "expectedToothpicks": 60, "expectedRemoved": 14},
+  {"name": "invalid zero", "n": 0, "expectedOutput": "n must be between 1 and 5"},
+  {"name": "invalid too large", "n": 6, "expectedOutput": "n must be between 1 and 5"}
+]
