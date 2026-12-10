@@ -1,0 +1,69 @@
+{
+  "task": "Task 3 - Security Switches",
+  "technique": "Decrease and Conquer",
+  "indexing_convention": "1-based left-to-right (1 = leftmost, n = rightmost)",
+  "test_cases": [
+    {
+      "id": "TC-01",
+      "name": "Base Case (Single Switch)",
+      "n": 1,
+      "expected_min_moves": 1,
+      "expected_toggles": [1],
+      "notes": "Single rightmost switch can be toggled immediately."
+    },
+    {
+      "id": "TC-02",
+      "name": "Two Switches",
+      "n": 2,
+      "expected_min_moves": 2,
+      "expected_toggles": [1, 2],
+      "notes": "Switch 1 is immediately eligible because switch 2 is ON and no switches lie to its right."
+    },
+    {
+      "id": "TC-03",
+      "name": "Three Switches (Standard Case)",
+      "n": 3,
+      "expected_min_moves": 5,
+      "expected_toggles": [3, 1, 3, 2, 3],
+      "notes": "Demonstrates turning off switch 3, toggling switch 1, restoring switch 3, then solving n-1."
+    },
+    {
+      "id": "TC-04",
+      "name": "Four Switches (Full Recursive Structure)",
+      "n": 4,
+      "expected_min_moves": 10,
+      "expected_toggles": [3, 4, 1, 4, 3, 4, 2, 4, 3, 4],
+      "notes": "Exercises both turn_off(n-2), turn_on(n-2), and turn_off(n-1) subproblems."
+    },
+    {
+      "id": "TC-05",
+      "name": "Five Switches (Medium Case)",
+      "n": 5,
+      "expected_min_moves": 21,
+      "expected_toggles": [5, 3, 5, 4, 5, 1, 5, 4, 5, 3, 5, 4, 5, 2, 5, 4, 5, 3, 5, 4, 5],
+      "notes": "Verifies T(5) = T(4) + 2*T(3) + 1 = 10 + 10 + 1 = 21."
+    },
+    {
+      "id": "TC-06",
+      "name": "Six Switches (Larger Case)",
+      "n": 6,
+      "expected_min_moves": 42,
+      "notes": "Verifies T(6) = floor((2^7 - 1) / 3) = 42."
+    },
+    {
+      "id": "TC-07",
+      "name": "Ten Switches (Stress & Scaling Case)",
+      "n": 10,
+      "expected_min_moves": 682,
+      "notes": "Verifies exponential scaling T(10) = floor((2^11 - 1) / 3) = 682."
+    },
+    {
+      "id": "TC-08",
+      "name": "Edge Case (Zero Switches)",
+      "n": 0,
+      "expected_min_moves": 0,
+      "expected_toggles": [],
+      "notes": "Empty row requires zero moves."
+    }
+  ]
+}
