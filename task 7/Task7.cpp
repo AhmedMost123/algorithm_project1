@@ -116,8 +116,7 @@ int main() {
     }
 
     // Display the number of testers used
-    cout << "Number of testers used: "
-         << plan.schedule.size() << "\n\n";
+    cout << "Number of testers used: "<< plan.schedule.size() << "\n\n";
 
     // Display each tester's tasting schedule
     for (int i = 0; i < plan.schedule.size(); i++) {

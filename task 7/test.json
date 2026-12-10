@@ -1,0 +1,40 @@
+{
+  "tests": [
+    {
+      "name": "10 testers - should be possible",
+      "input": {
+        "testers": 10
+      },
+      "expected": {
+        "possible": true
+      }
+    },
+    {
+      "name": "8 testers - should be impossible",
+      "input": {
+        "testers": 8
+      },
+      "expected": {
+        "possible": false
+      }
+    },
+    {
+      "name": "9 testers - should be impossible",
+      "input": {
+        "testers": 9
+      },
+      "expected": {
+        "possible": false
+      }
+    },
+    {
+      "name": "11 testers - should be possible",
+      "input": {
+        "testers": 11
+      },
+      "expected": {
+        "possible": true
+      }
+    }
+  ]
+}
